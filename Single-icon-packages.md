@@ -2,4 +2,9 @@ IHTNLOSCI Single icon packages are modified versions of IHTNLOSCI with only one 
 
 Just install the corresponding APK and enjoy your favorite variant of the custom LineageOS Camera icon
 
-**Coming soon**
+**Headers above the icon are links to the APKs**
+
+### [Default](https://github.com/Puffercat/IHTNLOSCI_SI_APKs/raw/main/xyz.puffercat.ihtnlosci.si_default-1.0.0-release.apk)
+![Default icon](https://github.com/Puffercat/IHTNLOSCI_SI_APKs/raw/images/default.png)
+
+**More coming soon**

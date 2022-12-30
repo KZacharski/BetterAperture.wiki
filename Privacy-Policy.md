@@ -1,0 +1,1 @@
+BetterAperture doesn’t collect or share any data. The app doesn’t require any permissions.

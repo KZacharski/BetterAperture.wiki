@@ -4,7 +4,7 @@ Just install the corresponding APK and enjoy your favorite variant of the custom
 
 **Headers above the icon are links to the APKs**
 
-### [Default](https://github.com/Puffercat/BetterAperture_SI_APKs/blob/main/xyz.puffercat.betteraperture.si_default-1.0.0-release.apk)
+### [Default](https://github.com/Puffercat/BetterAperture_SI_APKs/raw/main/xyz.puffercat.betteraperture.si_default-1.0.0-release.apk)
 ![Default icon](https://github.com/Puffercat/BetterAperture_SI_APKs/raw/images/default.png)
 
 **More coming soon**
